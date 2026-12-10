@@ -1,11 +1,10 @@
-slack.com
-slack-edge.com
-zoom.us
-zoom.com
-line.me
-line-scdn.net
 element.io
+line-scdn.net
+line.me
 matrix.org
+slack-edge.com
+slack.com
 threema.ch
 wire.com
-vibercdn.com
+zoom.com
+zoom.us

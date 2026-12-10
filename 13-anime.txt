@@ -3,7 +3,6 @@ amedia.site
 anilib.me
 anilibria.org
 anilibria.tv
-anilibria.uno
 anilibria.wtf
 animaunt.org
 anime-portal.su
@@ -17,15 +16,12 @@ bato.to
 danbooru.donmai.us
 delivery.2d.net.co
 dorama.live
-doramalive.ru
 doramy.club
 e621.net
 ficbook.net
 gelbooru.com
 jut-su.net
 jut.su
-kara.su
-kemono.su
 manga-chan.me
 mangadex.org
 mangahub.ru

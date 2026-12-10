@@ -1,0 +1,6 @@
+anysphere-binaries.s3.us-east-1.amazonaws.com
+cursor-cdn.com
+cursor.com
+cursor.sh
+cursorapi.com
+cursorvm.com

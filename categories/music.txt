@@ -1,0 +1,16 @@
+audio-ak-spotify-com.akamaized.net
+audio4-ak-spotify-com.akamaized.net
+deezer.com
+dzcdn.net
+heads-ak-spotify-com.akamaized.net
+heads4-ak-spotify-com.akamaized.net
+pscdn.co
+scdn.co
+sndcdn.com
+soundcloud.com
+spoti.fi
+spotify.com
+spotify.link
+spotifycdn.com
+spotifycdn.net
+tidal.com

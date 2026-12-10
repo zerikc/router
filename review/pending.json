@@ -1,0 +1,42 @@
+{
+  "checked_date": "2026-12-08",
+  "items": [
+    {
+      "domains": [
+        "amd.online",
+        "animego.me"
+      ],
+      "reason": "Наблюдались HTTPS-перенаправления с amedia.site и animego.org; принадлежность сервису ещё не подтверждена.",
+      "action": "Не добавлены в активные списки."
+    },
+    {
+      "domains": [
+        "alador.space",
+        "pushbr.com"
+      ],
+      "reason": "TLS-сертификат корневого имени не совпал с именем хоста.",
+      "action": "Сохранены: результат проверки корня не доказывает неисправность поддоменов."
+    },
+    {
+      "domains": [
+        "clients6.google.com",
+        "firebaseinstallations.googleapis.com"
+      ],
+      "reason": "Общие зависимости Google AI из общественного списка; правило может затронуть другие сервисы.",
+      "action": "Добавлять после проверки запросов приложения."
+    },
+    {
+      "domains": [
+        "internalfb.com",
+        "circlecrewpinkcrowd.com",
+        "quiz.directory",
+        "telega.one",
+        "tellapart.com",
+        "twitpic.com",
+        "twitterflightschool.com"
+      ],
+      "reason": "Есть в общественных списках; необходимость для основного сервиса не подтверждена.",
+      "action": "Не добавлены в активные списки."
+    }
+  ]
+}

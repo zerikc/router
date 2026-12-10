@@ -1,0 +1,14 @@
+anysphere-binaries.s3.us-east-1.amazonaws.com
+api.app.prod.grazie.aws.intellij.net
+api.jetbrains.cloud
+codeium.com
+cursor-cdn.com
+cursor.com
+cursor.sh
+cursorapi.com
+cursorvm.com
+githubcopilot.com
+jetbrains.ai
+lovable.dev
+v0.dev
+windsurf.com

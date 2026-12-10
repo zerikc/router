@@ -3,7 +3,6 @@
 9tv.co.il
 activatica.org
 agents.media
-api.theins.info
 arbat.media
 atn.ua
 azathabar.com
@@ -39,7 +38,6 @@ europesays.com
 euroradio.fm
 eutrp.eu
 expres.online
-fn-volga.ru
 fonge.org
 fortanga.org
 foxnews.com
@@ -63,10 +61,8 @@ istories.media
 itsmycity.ru
 jskor.ill.in.ua
 kaktus.media
-kasparov.ru
 kavkaz-uzel.eu
 kavkazr.com
-kolsar.org
 kor.ill.in.ua
 korrespondent.net
 kovcheg.live
@@ -81,7 +77,6 @@ merezha.co
 metla.press
 mezha.net
 mignews.com
-moscowtimes.ru
 news.google.com
 newsru.co.il
 newsru.com
@@ -93,7 +88,6 @@ novyny.live
 obozrevatel.com
 oi.legal
 openmedia.io
-opposition-news.com
 ovd.info
 ovd.legal
 ovd.news
@@ -119,7 +113,6 @@ radiosakharov.org
 radiosvoboda.org
 rbc.ua
 realist.online
-republic.ru
 rezonans.media
 rferl.org
 rima.media
@@ -139,7 +132,6 @@ sobesednik.com
 sotaproject.com
 spektr.press
 spiegel.de
-sputnikipogrom.com
 strana.news
 strana.today
 suspilne.media

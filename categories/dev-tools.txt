@@ -1,0 +1,5 @@
+grafana.com
+hashicorp.com
+jetbrains.com
+notepad-plus-plus.org
+terraform.io
