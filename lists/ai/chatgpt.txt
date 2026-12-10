@@ -1,0 +1,8 @@
+cdn.openaimerge.com
+chat.com
+chatgpt.com
+oaistatic.com
+oaistatsig.com
+oaiusercontent.com
+openai.com
+sora.com

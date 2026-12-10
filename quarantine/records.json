@@ -1,0 +1,362 @@
+[
+  {
+    "file": "02-youtube.txt",
+    "domain": "yting.com",
+    "status": "SERVFAIL",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 2,
+      "AAAA": 2,
+      "google_A": 2,
+      "google_AAAA": 2,
+      "google_NS": 2
+    }
+  },
+  {
+    "file": "06-discord.txt",
+    "domain": "discordpartygames.com",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "14-news.txt",
+    "domain": "api.theins.info",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "14-news.txt",
+    "domain": "fn-volga.ru",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "14-news.txt",
+    "domain": "kasparov.ru",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "14-news.txt",
+    "domain": "kolsar.org",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "14-news.txt",
+    "domain": "moscowtimes.ru",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "14-news.txt",
+    "domain": "opposition-news.com",
+    "status": "SERVFAIL",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 2,
+      "AAAA": 2,
+      "google_A": 2,
+      "google_AAAA": 2,
+      "google_NS": 2
+    }
+  },
+  {
+    "file": "14-news.txt",
+    "domain": "republic.ru",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "14-news.txt",
+    "domain": "sputnikipogrom.com",
+    "status": "SERVFAIL",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 2,
+      "AAAA": 2,
+      "google_A": 2,
+      "google_AAAA": 2,
+      "google_NS": 2
+    }
+  },
+  {
+    "file": "04-telegram.txt",
+    "domain": "telegram-cdn.org",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "12-hdrezka.txt",
+    "domain": "rezka.land",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "12-hdrezka.txt",
+    "domain": "rezka.my",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "11-messengers.txt",
+    "domain": "vibercdn.com",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "13-anime.txt",
+    "domain": "anilibria.uno",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "13-anime.txt",
+    "domain": "doramalive.ru",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "13-anime.txt",
+    "domain": "kara.su",
+    "status": "SERVFAIL",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 2,
+      "AAAA": 2,
+      "google_A": 2,
+      "google_AAAA": 2,
+      "google_NS": 2
+    }
+  },
+  {
+    "file": "13-anime.txt",
+    "domain": "kemono.su",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "07-kinopub.txt",
+    "domain": "cdn3t.store",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  },
+  {
+    "file": "07-kinopub.txt",
+    "domain": "cdn32.lol",
+    "status": "NXDOMAIN",
+    "checked_date": "2026-12-08",
+    "resolvers": [
+      "Cloudflare DoH",
+      "Google DoH"
+    ],
+    "recheck": "Google A с cd=true; www.A — тот же статус",
+    "dns_rcodes": {
+      "A": 3,
+      "AAAA": 3,
+      "google_A": 3,
+      "google_AAAA": 3,
+      "google_NS": 3
+    }
+  }
+]

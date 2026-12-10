@@ -1,0 +1,798 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-08",
+  "sources": {
+    "legacy": {
+      "url": "https://github.com/zerikc/router/tree/4ca29f6d095a2a2e206dce6a60c5bc94a0ddc6da",
+      "kind": "existing-list"
+    },
+    "openai": {
+      "url": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps",
+      "kind": "official"
+    },
+    "signal": {
+      "url": "https://support.signal.org/hc/en-us/articles/360007320291-Firewall-and-Internet-settings",
+      "kind": "official"
+    },
+    "notion": {
+      "url": "https://www.notion.com/help/allowlist-ip",
+      "kind": "official"
+    },
+    "jetbrains": {
+      "url": "https://youtrack.jetbrains.com/articles/SUPPORT-A-297/How-to-allow-access-to-JetBrains-AI-Assistant-Junie-in-the-company-network-firewall-proxy",
+      "kind": "official"
+    },
+    "cursor": {
+      "url": "https://cursor.com/docs/enterprise/network-configuration",
+      "kind": "official",
+      "note": "На дату аудита URL перенаправлялся на docs.grok.com; список по-прежнему содержит домены Cursor."
+    },
+    "discord": {
+      "url": "https://github.com/itdoginfo/allow-domains/blob/e89e5a8957989faefadd37df303f44b669716d52/Services/discord.lst",
+      "kind": "community"
+    },
+    "google_ai": {
+      "url": "https://github.com/itdoginfo/allow-domains/blob/e89e5a8957989faefadd37df303f44b669716d52/Services/google_ai.lst",
+      "kind": "community"
+    },
+    "google_meet": {
+      "url": "https://github.com/itdoginfo/allow-domains/blob/e89e5a8957989faefadd37df303f44b669716d52/Services/google_meet.lst",
+      "kind": "community"
+    },
+    "tiktok": {
+      "url": "https://github.com/itdoginfo/allow-domains/blob/e89e5a8957989faefadd37df303f44b669716d52/Services/tiktok.lst",
+      "kind": "community"
+    },
+    "block": {
+      "url": "https://github.com/itdoginfo/allow-domains/blob/e89e5a8957989faefadd37df303f44b669716d52/Categories/block.lst",
+      "kind": "community"
+    },
+    "geoblock": {
+      "url": "https://github.com/itdoginfo/allow-domains/blob/e89e5a8957989faefadd37df303f44b669716d52/Categories/geoblock.lst",
+      "kind": "community"
+    }
+  },
+  "lists": {
+    "lists/adult/illustrations.txt": {
+      "title": "Контент и иллюстрации 18+",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/adult/pornhub.txt": {
+      "title": "Pornhub — 18+",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/ai/builders.txt": {
+      "title": "AI-конструкторы",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/ai/chatgpt.txt": {
+      "title": "ChatGPT / OpenAI / Sora",
+      "sources": [
+        "legacy",
+        "openai"
+      ]
+    },
+    "lists/ai/claude.txt": {
+      "title": "Claude / Anthropic",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/ai/copilot.txt": {
+      "title": "Microsoft Copilot",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/ai/creative.txt": {
+      "title": "Генерация изображений, видео и звука",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/ai/cursor.txt": {
+      "title": "Cursor",
+      "sources": [
+        "legacy",
+        "cursor"
+      ]
+    },
+    "lists/ai/github-copilot.txt": {
+      "title": "GitHub Copilot",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/ai/google.txt": {
+      "title": "Gemini, NotebookLM и Google AI",
+      "sources": [
+        "legacy",
+        "google_ai"
+      ]
+    },
+    "lists/ai/grok.txt": {
+      "title": "Grok",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/ai/jetbrains.txt": {
+      "title": "JetBrains AI / Junie",
+      "sources": [
+        "legacy",
+        "jetbrains"
+      ]
+    },
+    "lists/ai/models.txt": {
+      "title": "Модели и API: Hugging Face, Mistral, OpenRouter",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/ai/other-chat.txt": {
+      "title": "Poe и Character.AI",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/ai/perplexity.txt": {
+      "title": "Perplexity",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/ai/windsurf.txt": {
+      "title": "Windsurf / Codeium",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/books/flibusta.txt": {
+      "title": "Флибуста",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/dev-tools/notepad-plus-plus.txt": {
+      "title": "Notepad++",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/dev-tools/tools.txt": {
+      "title": "HashiCorp, Terraform, Grafana — по необходимости",
+      "sources": [
+        "geoblock"
+      ]
+    },
+    "lists/entertainment/anime.txt": {
+      "title": "Аниме: существующие сайты и CDN",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/entertainment/catalogs.txt": {
+      "title": "Каталоги аниме и визуальных новелл",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/entertainment/dorama.txt": {
+      "title": "Дорамы",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/entertainment/manga.txt": {
+      "title": "Манга и тексты",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/games/roblox.txt": {
+      "title": "Roblox",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/media/catalogs.txt": {
+      "title": "TMDB: метаданные медиаклиентов",
+      "sources": [
+        "geoblock"
+      ]
+    },
+    "lists/media/disney.txt": {
+      "title": "Disney+",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/media/hdrezka.txt": {
+      "title": "HDRezka: существующие зеркала и CDN",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/media/kinopub.txt": {
+      "title": "KinoPub: существующие зеркала и CDN",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/media/music.txt": {
+      "title": "SoundCloud, Deezer, Tidal",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/media/netflix.txt": {
+      "title": "Netflix",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/media/spotify.txt": {
+      "title": "Spotify",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/media/twitch.txt": {
+      "title": "Twitch",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/media/vimeo.txt": {
+      "title": "Vimeo",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/media/youtube.txt": {
+      "title": "YouTube",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/messengers/discord.txt": {
+      "title": "Discord",
+      "sources": [
+        "legacy",
+        "discord"
+      ]
+    },
+    "lists/messengers/line.txt": {
+      "title": "LINE",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/messengers/matrix.txt": {
+      "title": "Element / Matrix",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/messengers/signal.txt": {
+      "title": "Signal",
+      "sources": [
+        "legacy",
+        "signal"
+      ]
+    },
+    "lists/messengers/slack.txt": {
+      "title": "Slack",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/messengers/telegram.txt": {
+      "title": "Telegram: сайты и веб-версия",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/messengers/threema.txt": {
+      "title": "Threema",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/messengers/viber.txt": {
+      "title": "Viber: доменный список",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/messengers/wire.txt": {
+      "title": "Wire",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/misc/nnmclub.txt": {
+      "title": "NNM-Club",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/misc/speedtest.txt": {
+      "title": "Speedtest: сайт",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/news/media.txt": {
+      "title": "Новости и СМИ",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/privacy/proton.txt": {
+      "title": "Proton",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/privacy/vpn-tools.txt": {
+      "title": "Загрузка VPN-инструментов и документация",
+      "sources": [
+        "block"
+      ]
+    },
+    "lists/social/bluesky.txt": {
+      "title": "Bluesky",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/social/images.txt": {
+      "title": "Pixiv, Imgur, Tumblr, Pinterest",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/social/linkedin.txt": {
+      "title": "LinkedIn",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/social/medium.txt": {
+      "title": "Medium",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/social/meta.txt": {
+      "title": "Instagram, Facebook, WhatsApp, Threads",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/social/patreon.txt": {
+      "title": "Patreon",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/social/reddit.txt": {
+      "title": "Reddit",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/social/snapchat.txt": {
+      "title": "Snapchat",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/social/tiktok.txt": {
+      "title": "TikTok",
+      "sources": [
+        "legacy",
+        "tiktok"
+      ]
+    },
+    "lists/social/x.txt": {
+      "title": "X / Twitter",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/software/adobe.txt": {
+      "title": "Adobe",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/software/design.txt": {
+      "title": "Canva, Miro, Sketch, Figma",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/software/jetbrains.txt": {
+      "title": "JetBrains: IDE и загрузки",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/software/notion.txt": {
+      "title": "Notion",
+      "sources": [
+        "legacy",
+        "notion"
+      ]
+    },
+    "lists/software/utilities.txt": {
+      "title": "iMazing, Aqara, Termius",
+      "sources": [
+        "legacy"
+      ]
+    },
+    "lists/video-calls/google-meet.txt": {
+      "title": "Google Meet",
+      "sources": [
+        "google_meet"
+      ]
+    },
+    "lists/video-calls/zoom.txt": {
+      "title": "Zoom: домены",
+      "sources": [
+        "legacy"
+      ]
+    }
+  },
+  "bundles": {
+    "01-ai.txt": {
+      "title": "AI-сервисы и инструменты разработки",
+      "legacy": true,
+      "inputs": [
+        "lists/ai/claude.txt",
+        "lists/ai/chatgpt.txt",
+        "lists/ai/google.txt",
+        "lists/ai/grok.txt",
+        "lists/ai/copilot.txt",
+        "lists/ai/github-copilot.txt",
+        "lists/ai/cursor.txt",
+        "lists/ai/windsurf.txt",
+        "lists/ai/jetbrains.txt",
+        "lists/ai/perplexity.txt",
+        "lists/ai/models.txt",
+        "lists/ai/creative.txt",
+        "lists/ai/builders.txt",
+        "lists/ai/other-chat.txt"
+      ]
+    },
+    "02-youtube.txt": {
+      "title": "YouTube",
+      "legacy": true,
+      "inputs": [
+        "lists/media/youtube.txt"
+      ]
+    },
+    "03-instagram-facebook-whatsapp.txt": {
+      "title": "Instagram, Facebook, WhatsApp, Threads",
+      "legacy": true,
+      "inputs": [
+        "lists/social/meta.txt"
+      ]
+    },
+    "04-telegram.txt": {
+      "title": "Telegram: сайты и веб-версия",
+      "legacy": true,
+      "inputs": [
+        "lists/messengers/telegram.txt"
+      ]
+    },
+    "05-twitter.txt": {
+      "title": "X / Twitter",
+      "legacy": true,
+      "inputs": [
+        "lists/social/x.txt"
+      ]
+    },
+    "06-discord.txt": {
+      "title": "Discord: домены",
+      "legacy": true,
+      "inputs": [
+        "lists/messengers/discord.txt"
+      ]
+    },
+    "07-kinopub.txt": {
+      "title": "KinoPub: зеркала и CDN",
+      "legacy": true,
+      "inputs": [
+        "lists/media/kinopub.txt"
+      ]
+    },
+    "08-media.txt": {
+      "title": "Видео, музыка и социальные сервисы",
+      "legacy": true,
+      "inputs": [
+        "lists/media/netflix.txt",
+        "lists/media/spotify.txt",
+        "lists/media/twitch.txt",
+        "lists/social/tiktok.txt",
+        "lists/social/reddit.txt",
+        "lists/media/music.txt",
+        "lists/social/bluesky.txt",
+        "lists/social/patreon.txt",
+        "lists/media/vimeo.txt",
+        "lists/media/disney.txt",
+        "lists/social/images.txt"
+      ]
+    },
+    "09-blocked-other.txt": {
+      "title": "Signal, Viber, Proton, Roblox и другие сервисы",
+      "legacy": true,
+      "inputs": [
+        "lists/messengers/signal.txt",
+        "lists/messengers/viber.txt",
+        "lists/social/linkedin.txt",
+        "lists/social/snapchat.txt",
+        "lists/privacy/proton.txt",
+        "lists/games/roblox.txt",
+        "lists/adult/pornhub.txt",
+        "lists/books/flibusta.txt",
+        "lists/misc/speedtest.txt",
+        "lists/social/medium.txt",
+        "lists/dev-tools/notepad-plus-plus.txt",
+        "lists/misc/nnmclub.txt"
+      ]
+    },
+    "10-software.txt": {
+      "title": "Программы и дизайн",
+      "legacy": true,
+      "inputs": [
+        "lists/software/jetbrains.txt",
+        "lists/software/notion.txt",
+        "lists/software/adobe.txt",
+        "lists/software/design.txt",
+        "lists/software/utilities.txt"
+      ]
+    },
+    "11-messengers.txt": {
+      "title": "Slack, Zoom, LINE, Matrix, Threema, Wire",
+      "legacy": true,
+      "inputs": [
+        "lists/messengers/slack.txt",
+        "lists/messengers/line.txt",
+        "lists/messengers/matrix.txt",
+        "lists/messengers/threema.txt",
+        "lists/messengers/wire.txt",
+        "lists/video-calls/zoom.txt"
+      ]
+    },
+    "12-hdrezka.txt": {
+      "title": "HDRezka: зеркала и CDN",
+      "legacy": true,
+      "inputs": [
+        "lists/media/hdrezka.txt"
+      ]
+    },
+    "13-anime.txt": {
+      "title": "Аниме, манга, дорамы и контент 18+",
+      "legacy": true,
+      "inputs": [
+        "lists/adult/illustrations.txt",
+        "lists/entertainment/dorama.txt",
+        "lists/entertainment/manga.txt",
+        "lists/entertainment/catalogs.txt",
+        "lists/entertainment/anime.txt"
+      ]
+    },
+    "14-news.txt": {
+      "title": "Новости и СМИ",
+      "legacy": true,
+      "inputs": [
+        "lists/news/media.txt"
+      ]
+    },
+    "categories/ai-chat.txt": {
+      "title": "AI-чаты и модели",
+      "legacy": false,
+      "inputs": [
+        "lists/ai/chatgpt.txt",
+        "lists/ai/claude.txt",
+        "lists/ai/copilot.txt",
+        "lists/ai/google.txt",
+        "lists/ai/grok.txt",
+        "lists/ai/models.txt",
+        "lists/ai/other-chat.txt",
+        "lists/ai/perplexity.txt"
+      ]
+    },
+    "categories/ai-development.txt": {
+      "title": "AI-инструменты разработки",
+      "legacy": false,
+      "inputs": [
+        "lists/ai/builders.txt",
+        "lists/ai/cursor.txt",
+        "lists/ai/github-copilot.txt",
+        "lists/ai/jetbrains.txt",
+        "lists/ai/windsurf.txt"
+      ]
+    },
+    "categories/ai-creative.txt": {
+      "title": "Генерация изображений, видео и звука",
+      "legacy": false,
+      "inputs": [
+        "lists/ai/creative.txt"
+      ]
+    },
+    "categories/video.txt": {
+      "title": "Видео и трансляции",
+      "legacy": false,
+      "inputs": [
+        "lists/media/disney.txt",
+        "lists/media/netflix.txt",
+        "lists/media/twitch.txt",
+        "lists/media/vimeo.txt",
+        "lists/media/youtube.txt"
+      ]
+    },
+    "categories/music.txt": {
+      "title": "Музыка",
+      "legacy": false,
+      "inputs": [
+        "lists/media/music.txt",
+        "lists/media/spotify.txt"
+      ]
+    },
+    "categories/social.txt": {
+      "title": "Социальные сервисы",
+      "legacy": false,
+      "inputs": [
+        "lists/social/bluesky.txt",
+        "lists/social/images.txt",
+        "lists/social/linkedin.txt",
+        "lists/social/meta.txt",
+        "lists/social/patreon.txt",
+        "lists/social/reddit.txt",
+        "lists/social/snapchat.txt",
+        "lists/social/tiktok.txt",
+        "lists/social/x.txt",
+        "lists/social/medium.txt"
+      ]
+    },
+    "categories/messengers.txt": {
+      "title": "Мессенджеры",
+      "legacy": false,
+      "inputs": [
+        "lists/messengers/discord.txt",
+        "lists/messengers/line.txt",
+        "lists/messengers/matrix.txt",
+        "lists/messengers/signal.txt",
+        "lists/messengers/slack.txt",
+        "lists/messengers/telegram.txt",
+        "lists/messengers/threema.txt",
+        "lists/messengers/viber.txt",
+        "lists/messengers/wire.txt"
+      ]
+    },
+    "categories/video-calls.txt": {
+      "title": "Видеосвязь: домены",
+      "legacy": false,
+      "inputs": [
+        "lists/video-calls/google-meet.txt",
+        "lists/video-calls/zoom.txt"
+      ]
+    },
+    "categories/privacy.txt": {
+      "title": "Почта и приватность: Proton",
+      "legacy": false,
+      "inputs": [
+        "lists/privacy/proton.txt"
+      ]
+    },
+    "categories/vpn-tools.txt": {
+      "title": "VPN-инструменты: загрузки и документация",
+      "legacy": false,
+      "inputs": [
+        "lists/privacy/vpn-tools.txt"
+      ]
+    },
+    "categories/games.txt": {
+      "title": "Игры: Roblox",
+      "legacy": false,
+      "inputs": [
+        "lists/games/roblox.txt"
+      ]
+    },
+    "categories/dev-tools.txt": {
+      "title": "Инструменты разработки",
+      "legacy": false,
+      "inputs": [
+        "lists/dev-tools/tools.txt",
+        "lists/software/jetbrains.txt",
+        "lists/dev-tools/notepad-plus-plus.txt"
+      ]
+    },
+    "categories/software.txt": {
+      "title": "Программы и дизайн",
+      "legacy": false,
+      "inputs": [
+        "lists/software/adobe.txt",
+        "lists/software/design.txt",
+        "lists/software/jetbrains.txt",
+        "lists/software/notion.txt",
+        "lists/software/utilities.txt"
+      ]
+    },
+    "categories/media-catalogs.txt": {
+      "title": "Метаданные медиаклиентов",
+      "legacy": false,
+      "inputs": [
+        "lists/media/catalogs.txt"
+      ]
+    },
+    "categories/anime.txt": {
+      "title": "Аниме",
+      "legacy": false,
+      "inputs": [
+        "lists/entertainment/anime.txt"
+      ]
+    },
+    "categories/manga.txt": {
+      "title": "Манга и тексты",
+      "legacy": false,
+      "inputs": [
+        "lists/entertainment/manga.txt"
+      ]
+    },
+    "categories/dorama.txt": {
+      "title": "Дорамы",
+      "legacy": false,
+      "inputs": [
+        "lists/entertainment/dorama.txt"
+      ]
+    },
+    "categories/anime-catalogs.txt": {
+      "title": "Каталоги аниме",
+      "legacy": false,
+      "inputs": [
+        "lists/entertainment/catalogs.txt"
+      ]
+    },
+    "categories/adult.txt": {
+      "title": "Контент 18+",
+      "legacy": false,
+      "inputs": [
+        "lists/adult/illustrations.txt",
+        "lists/adult/pornhub.txt"
+      ]
+    },
+    "categories/news.txt": {
+      "title": "Новости и СМИ",
+      "legacy": false,
+      "inputs": [
+        "lists/news/media.txt"
+      ]
+    },
+    "categories/books.txt": {
+      "title": "Книги",
+      "legacy": false,
+      "inputs": [
+        "lists/books/flibusta.txt"
+      ]
+    },
+    "categories/other.txt": {
+      "title": "Прочие сервисы",
+      "legacy": false,
+      "inputs": [
+        "lists/misc/nnmclub.txt",
+        "lists/misc/speedtest.txt"
+      ]
+    }
+  }
+}
