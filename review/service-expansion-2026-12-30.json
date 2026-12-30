@@ -1,0 +1,330 @@
+{
+  "checked_date": "2026-12-30",
+  "scope": "Дополнение используемых сервисов по официальным сетевым требованиям и необязательные медиакаталоги.",
+  "added": [
+    {
+      "domain": "cdn.workos.com",
+      "service": "ChatGPT",
+      "purpose": "Login assets",
+      "optional": true,
+      "source": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps",
+      "file": "lists/ai/chatgpt.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "forwarder.workos.com",
+      "service": "ChatGPT",
+      "purpose": "Login flow",
+      "optional": true,
+      "source": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps",
+      "file": "lists/ai/chatgpt.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "frontend-apps-multi-region.workos.com",
+      "service": "ChatGPT",
+      "purpose": "Login frontend",
+      "optional": true,
+      "source": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps",
+      "file": "lists/ai/chatgpt.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "images.workoscdn.com",
+      "service": "ChatGPT",
+      "purpose": "Login images",
+      "optional": true,
+      "source": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps",
+      "file": "lists/ai/chatgpt.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "setup.workos.com",
+      "service": "ChatGPT",
+      "purpose": "Account/organization setup",
+      "optional": true,
+      "source": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps",
+      "file": "lists/ai/chatgpt.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "workos.imgix.net",
+      "service": "ChatGPT",
+      "purpose": "WorkOS login imagery",
+      "optional": true,
+      "source": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps",
+      "file": "lists/ai/chatgpt.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "claudemcpcontent.com",
+      "service": "Claude",
+      "purpose": "Interactive MCP widgets",
+      "optional": true,
+      "source": "https://code.claude.com/docs/en/network-config",
+      "file": "lists/ai/claude.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "copilot-proxy.githubusercontent.com",
+      "service": "GitHub Copilot",
+      "purpose": "Suggestions API",
+      "optional": false,
+      "source": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "file": "lists/ai/github-copilot.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "origin-tracker.githubusercontent.com",
+      "service": "GitHub Copilot",
+      "purpose": "Public-code matching",
+      "optional": true,
+      "source": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "file": "lists/ai/github-copilot.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "cdn.agentclientprotocol.com",
+      "service": "JetBrains ACP agents",
+      "purpose": "Agent registry CDN",
+      "optional": true,
+      "source": "https://youtrack.jetbrains.com/articles/SUPPORT-A-297/How-to-allow-access-to-JetBrains-AI-Assistant-Junie-in-the-company-network-firewall-proxy",
+      "file": "lists/ai/jetbrains.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "slack-files.com",
+      "service": "Slack",
+      "purpose": "Публичные ссылки на файлы и миниатюры, подтверждены примерами официального API.",
+      "optional": false,
+      "source": "https://docs.slack.dev/reference/methods/files.sharedPublicURL/",
+      "file": "lists/messengers/slack.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "slack-imgs.com",
+      "service": "Slack",
+      "purpose": "Проксирование изображений и предпросмотр изображений в сообщениях (image unfurling).",
+      "optional": false,
+      "source": "https://slack.engineering/traffic-101-packets-mostly-flow/",
+      "file": "lists/messengers/slack.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "mirostatic.com",
+      "service": "Miro",
+      "purpose": "Глобальный production-домен ресурсов Miro из официального списка.",
+      "optional": false,
+      "source": "https://help.miro.com/hc/en-us/articles/20857452690706-Miro-domains-reference",
+      "file": "lists/software/design.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "miro-apps.com",
+      "service": "Miro",
+      "purpose": "Глобальный production-домен приложений Miro из официального списка.",
+      "optional": false,
+      "source": "https://help.miro.com/hc/en-us/articles/20857452690706-Miro-domains-reference",
+      "file": "lists/software/design.txt",
+      "dns_state": "NODATA",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0,
+        "google_A": 0,
+        "google_AAAA": 0
+      }
+    },
+    {
+      "domain": "realtimeboard.com",
+      "service": "Miro",
+      "purpose": "Дополнительный глобальный production-домен Miro, включая поддомены.",
+      "optional": false,
+      "source": "https://help.miro.com/hc/en-us/articles/20857452690706-Miro-domains-reference",
+      "file": "lists/software/design.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "canva-apps.com",
+      "service": "Canva",
+      "purpose": "Canva Apps; требуется для использования приложений Canva.",
+      "optional": true,
+      "source": "https://www.canva.com/help/allow-canva-through-firewall/",
+      "file": "lists/software/design.txt",
+      "dns_state": "NODATA",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0,
+        "google_A": 0,
+        "google_AAAA": 0
+      }
+    },
+    {
+      "domain": "canva.link",
+      "service": "Canva",
+      "purpose": "Ссылки на опубликованные и общие дизайны Canva.",
+      "optional": false,
+      "source": "https://www.canva.com/help/allow-canva-through-firewall/",
+      "file": "lists/software/design.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "canvacode.com",
+      "service": "Canva",
+      "purpose": "Некоторые AI-функции Canva.",
+      "optional": true,
+      "source": "https://www.canva.com/help/allow-canva-through-firewall/",
+      "file": "lists/software/design.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "canva.ai",
+      "service": "Canva",
+      "purpose": "AI-функции Canva.",
+      "optional": true,
+      "source": "https://www.canva.com/help/allow-canva-through-firewall/",
+      "file": "lists/software/design.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "figma.site",
+      "service": "Figma",
+      "purpose": "Дополнительная поверхность Figma Sites/Make; покрывает вложенные makeproxy-c и makeproxy-m поддомены.",
+      "optional": true,
+      "source": "https://help.figma.com/hc/en-us/articles/19424714305943-Adjust-your-network-settings",
+      "file": "lists/software/design.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "trakt.tv",
+      "service": "Trakt",
+      "purpose": "API, история просмотров и синхронизация списков; покрывает api/auth/apiz поддомены.",
+      "optional": true,
+      "source": "https://developer.trakt.tv/docs/api-url",
+      "file": "lists/media/trakt.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "omdbapi.com",
+      "service": "OMDb",
+      "purpose": "Метаданные фильмов/сериалов и API постеров; покрывает www и img.",
+      "optional": true,
+      "source": "https://www.omdbapi.com/",
+      "file": "lists/media/omdb.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "fanart.tv",
+      "service": "Fanart.TV",
+      "purpose": "API иллюстраций для медиаклиентов; покрывает webservice.fanart.tv.",
+      "optional": true,
+      "source": "https://api.fanart.tv/",
+      "file": "lists/media/fanart.txt",
+      "dns_state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    }
+  ],
+  "active_domains_after_update": 593,
+  "source_files_after_update": 72,
+  "conditional_not_enabled": [
+    "hcaptcha.com",
+    "challenges.cloudflare.com",
+    "accounts.spacexsi.com",
+    "api.github.com",
+    "github.githubassets.com"
+  ],
+  "dns_not_enabled": [
+    {
+      "domain": "figma.app",
+      "state": "SERVFAIL"
+    }
+  ],
+  "limitations": [
+    "Наличие в allowlist не означает обязательность VPN для каждого аккаунта.",
+    "Trakt, OMDb и Fanart.TV — самостоятельные необязательные сервисы, а не установленные зависимости KinoPub.",
+    "Общие облака, платёжные домены, телеметрия и реклама не добавлялись.",
+    "NODATA на корневом имени не означает неисправность используемых поддоменов."
+  ]
+}

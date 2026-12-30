@@ -1,8 +1,14 @@
 cdn.openaimerge.com
+cdn.workos.com
 chat.com
 chatgpt.com
+forwarder.workos.com
+frontend-apps-multi-region.workos.com
+images.workoscdn.com
 oaistatic.com
 oaistatsig.com
 oaiusercontent.com
 openai.com
+setup.workos.com
 sora.com
+workos.imgix.net

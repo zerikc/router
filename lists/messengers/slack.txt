@@ -1,2 +1,4 @@
 slack-edge.com
+slack-files.com
+slack-imgs.com
 slack.com

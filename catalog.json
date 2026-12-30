@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_date": "2026-12-08",
+  "checked_date": "2026-12-30",
   "sources": {
     "legacy": {
       "url": "https://github.com/zerikc/router/tree/4ca29f6d095a2a2e206dce6a60c5bc94a0ddc6da",
@@ -8,7 +8,8 @@
     },
     "openai": {
       "url": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps",
-      "kind": "official"
+      "kind": "official",
+      "checked_date": "2026-12-30"
     },
     "signal": {
       "url": "https://support.signal.org/hc/en-us/articles/360007320291-Firewall-and-Internet-settings",
@@ -20,7 +21,8 @@
     },
     "jetbrains": {
       "url": "https://youtrack.jetbrains.com/articles/SUPPORT-A-297/How-to-allow-access-to-JetBrains-AI-Assistant-Junie-in-the-company-network-firewall-proxy",
-      "kind": "official"
+      "kind": "official",
+      "checked_date": "2026-12-30"
     },
     "cursor": {
       "url": "https://cursor.com/docs/enterprise/network-configuration",
@@ -50,6 +52,83 @@
     "geoblock": {
       "url": "https://github.com/itdoginfo/allow-domains/blob/e89e5a8957989faefadd37df303f44b669716d52/Categories/geoblock.lst",
       "kind": "community"
+    },
+    "router-observed": {
+      "url": "../review/address-refresh-2026-12-30.json",
+      "kind": "installed-list",
+      "checked_date": "2026-12-30",
+      "note": "Сопоставление установленного набора с коллекцией; частные настройки и прямые маршруты не публикуются."
+    },
+    "librivox": {
+      "url": "https://librivox.org/pages/about-librivox/",
+      "kind": "official",
+      "checked_date": "2026-12-30"
+    },
+    "mdblist": {
+      "url": "https://docs.mdblist.com/docs/api",
+      "kind": "official",
+      "checked_date": "2026-12-30"
+    },
+    "nvidia": {
+      "url": "https://www.nvidia.com/en-us/about-nvidia/",
+      "kind": "official",
+      "checked_date": "2026-12-30"
+    },
+    "kinopub-assets": {
+      "url": "https://kino.watch/user/login",
+      "kind": "observed-dependency",
+      "checked_date": "2026-12-30",
+      "note": "HTML страницы использует точный хост m.staticpop.net в preconnect, dns-prefetch и og:image; принадлежность CDN и необходимость VPN этим не подтверждаются."
+    },
+    "claude-network": {
+      "url": "https://code.claude.com/docs/en/network-config",
+      "kind": "official",
+      "checked_date": "2026-12-30"
+    },
+    "github-copilot-network": {
+      "url": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "kind": "official",
+      "checked_date": "2026-12-30"
+    },
+    "slack-files": {
+      "url": "https://docs.slack.dev/reference/methods/files.sharedPublicURL/",
+      "kind": "official",
+      "checked_date": "2026-12-30"
+    },
+    "slack-images": {
+      "url": "https://slack.engineering/traffic-101-packets-mostly-flow/",
+      "kind": "official",
+      "checked_date": "2026-12-30"
+    },
+    "miro-network": {
+      "url": "https://help.miro.com/hc/en-us/articles/20857452690706-Miro-domains-reference",
+      "kind": "official",
+      "checked_date": "2026-12-30"
+    },
+    "canva-network": {
+      "url": "https://www.canva.com/help/allow-canva-through-firewall/",
+      "kind": "official",
+      "checked_date": "2026-12-30"
+    },
+    "figma-network": {
+      "url": "https://help.figma.com/hc/en-us/articles/19424714305943-Adjust-your-network-settings",
+      "kind": "official",
+      "checked_date": "2026-12-30"
+    },
+    "trakt": {
+      "url": "https://developer.trakt.tv/docs/api-url",
+      "kind": "official",
+      "checked_date": "2026-12-30"
+    },
+    "omdb": {
+      "url": "https://www.omdbapi.com/",
+      "kind": "official",
+      "checked_date": "2026-12-30"
+    },
+    "fanart": {
+      "url": "https://api.fanart.tv/",
+      "kind": "official",
+      "checked_date": "2026-12-30"
     }
   },
   "lists": {
@@ -81,7 +160,8 @@
     "lists/ai/claude.txt": {
       "title": "Claude / Anthropic",
       "sources": [
-        "legacy"
+        "legacy",
+        "claude-network"
       ]
     },
     "lists/ai/copilot.txt": {
@@ -106,7 +186,8 @@
     "lists/ai/github-copilot.txt": {
       "title": "GitHub Copilot",
       "sources": [
-        "legacy"
+        "legacy",
+        "github-copilot-network"
       ]
     },
     "lists/ai/google.txt": {
@@ -157,6 +238,13 @@
       "title": "Флибуста",
       "sources": [
         "legacy"
+      ]
+    },
+    "lists/books/librivox.txt": {
+      "title": "LibriVox: аудиокниги",
+      "sources": [
+        "router-observed",
+        "librivox"
       ]
     },
     "lists/dev-tools/notepad-plus-plus.txt": {
@@ -213,6 +301,12 @@
         "legacy"
       ]
     },
+    "lists/media/fanart.txt": {
+      "title": "Fanart.TV: медиакаталог и API",
+      "sources": [
+        "fanart"
+      ]
+    },
     "lists/media/hdrezka.txt": {
       "title": "HDRezka: существующие зеркала и CDN",
       "sources": [
@@ -222,7 +316,16 @@
     "lists/media/kinopub.txt": {
       "title": "KinoPub: существующие зеркала и CDN",
       "sources": [
-        "legacy"
+        "legacy",
+        "router-observed",
+        "kinopub-assets"
+      ]
+    },
+    "lists/media/mdblist.txt": {
+      "title": "MDBList: списки и метаданные фильмов",
+      "sources": [
+        "router-observed",
+        "mdblist"
       ]
     },
     "lists/media/music.txt": {
@@ -237,10 +340,22 @@
         "legacy"
       ]
     },
+    "lists/media/omdb.txt": {
+      "title": "OMDb: медиакаталог и API",
+      "sources": [
+        "omdb"
+      ]
+    },
     "lists/media/spotify.txt": {
       "title": "Spotify",
       "sources": [
         "legacy"
+      ]
+    },
+    "lists/media/trakt.txt": {
+      "title": "Trakt: медиакаталог и API",
+      "sources": [
+        "trakt"
       ]
     },
     "lists/media/twitch.txt": {
@@ -290,7 +405,9 @@
     "lists/messengers/slack.txt": {
       "title": "Slack",
       "sources": [
-        "legacy"
+        "legacy",
+        "slack-files",
+        "slack-images"
       ]
     },
     "lists/messengers/telegram.txt": {
@@ -321,6 +438,13 @@
       "title": "NNM-Club",
       "sources": [
         "legacy"
+      ]
+    },
+    "lists/misc/rutracker.txt": {
+      "title": "RuTracker",
+      "sources": [
+        "router-observed",
+        "block"
       ]
     },
     "lists/misc/speedtest.txt": {
@@ -417,7 +541,10 @@
     "lists/software/design.txt": {
       "title": "Canva, Miro, Sketch, Figma",
       "sources": [
-        "legacy"
+        "legacy",
+        "miro-network",
+        "canva-network",
+        "figma-network"
       ]
     },
     "lists/software/jetbrains.txt": {
@@ -431,6 +558,13 @@
       "sources": [
         "legacy",
         "notion"
+      ]
+    },
+    "lists/software/nvidia.txt": {
+      "title": "NVIDIA",
+      "sources": [
+        "router-observed",
+        "nvidia"
       ]
     },
     "lists/software/utilities.txt": {
@@ -516,7 +650,7 @@
       ]
     },
     "08-media.txt": {
-      "title": "Видео, музыка и социальные сервисы",
+      "title": "Видео, музыка, социальные сервисы и медиакаталоги",
       "legacy": true,
       "inputs": [
         "lists/media/netflix.txt",
@@ -529,7 +663,11 @@
         "lists/social/patreon.txt",
         "lists/media/vimeo.txt",
         "lists/media/disney.txt",
-        "lists/social/images.txt"
+        "lists/social/images.txt",
+        "lists/books/librivox.txt",
+        "lists/media/trakt.txt",
+        "lists/media/omdb.txt",
+        "lists/media/fanart.txt"
       ]
     },
     "09-blocked-other.txt": {
@@ -547,7 +685,8 @@
         "lists/misc/speedtest.txt",
         "lists/social/medium.txt",
         "lists/dev-tools/notepad-plus-plus.txt",
-        "lists/misc/nnmclub.txt"
+        "lists/misc/nnmclub.txt",
+        "lists/misc/rutracker.txt"
       ]
     },
     "10-software.txt": {
@@ -558,7 +697,9 @@
         "lists/software/notion.txt",
         "lists/software/adobe.txt",
         "lists/software/design.txt",
-        "lists/software/utilities.txt"
+        "lists/software/utilities.txt",
+        "lists/software/nvidia.txt",
+        "lists/media/mdblist.txt"
       ]
     },
     "11-messengers.txt": {
@@ -726,14 +867,19 @@
         "lists/software/design.txt",
         "lists/software/jetbrains.txt",
         "lists/software/notion.txt",
-        "lists/software/utilities.txt"
+        "lists/software/utilities.txt",
+        "lists/software/nvidia.txt"
       ]
     },
     "categories/media-catalogs.txt": {
       "title": "Метаданные медиаклиентов",
       "legacy": false,
       "inputs": [
-        "lists/media/catalogs.txt"
+        "lists/media/catalogs.txt",
+        "lists/media/mdblist.txt",
+        "lists/media/trakt.txt",
+        "lists/media/omdb.txt",
+        "lists/media/fanart.txt"
       ]
     },
     "categories/anime.txt": {
@@ -783,7 +929,8 @@
       "title": "Книги",
       "legacy": false,
       "inputs": [
-        "lists/books/flibusta.txt"
+        "lists/books/flibusta.txt",
+        "lists/books/librivox.txt"
       ]
     },
     "categories/other.txt": {
@@ -791,7 +938,8 @@
       "legacy": false,
       "inputs": [
         "lists/misc/nnmclub.txt",
-        "lists/misc/speedtest.txt"
+        "lists/misc/speedtest.txt",
+        "lists/misc/rutracker.txt"
       ]
     }
   }

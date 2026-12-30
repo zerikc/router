@@ -1,3 +1,4 @@
 api.app.prod.grazie.aws.intellij.net
 api.jetbrains.cloud
+cdn.agentclientprotocol.com
 jetbrains.ai

@@ -1,2 +1,6 @@
+fanart.tv
+mdblist.com
+omdbapi.com
 themoviedb.org
 tmdb.org
+trakt.tv

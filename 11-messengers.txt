@@ -3,6 +3,8 @@ line-scdn.net
 line.me
 matrix.org
 slack-edge.com
+slack-files.com
+slack-imgs.com
 slack.com
 threema.ch
 wire.com

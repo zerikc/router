@@ -1,7 +1,9 @@
 anysphere-binaries.s3.us-east-1.amazonaws.com
 api.app.prod.grazie.aws.intellij.net
 api.jetbrains.cloud
+cdn.agentclientprotocol.com
 codeium.com
+copilot-proxy.githubusercontent.com
 cursor-cdn.com
 cursor.com
 cursor.sh
@@ -10,5 +12,6 @@ cursorvm.com
 githubcopilot.com
 jetbrains.ai
 lovable.dev
+origin-tracker.githubusercontent.com
 v0.dev
 windsurf.com

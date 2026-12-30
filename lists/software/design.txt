@@ -1,4 +1,12 @@
+canva-apps.com
+canva.ai
 canva.com
+canva.link
+canvacode.com
 figma.com
+figma.site
+miro-apps.com
 miro.com
+mirostatic.com
+realtimeboard.com
 sketch.com

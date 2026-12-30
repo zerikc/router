@@ -11,15 +11,19 @@ antigravity.google
 antigravity.googleapis.com
 bard.google.com
 cdn.openaimerge.com
+cdn.workos.com
 character.ai
 chat.com
 chatgpt.com
 claude.ai
 claude.com
+claudemcpcontent.com
 claudeusercontent.com
 copilot.microsoft.com
 deepmind.com
 deepmind.google
+forwarder.workos.com
+frontend-apps-multi-region.workos.com
 geller-pa.googleapis.com
 gemini.google
 gemini.google.com
@@ -28,6 +32,7 @@ generativelanguage.googleapis.com
 grok.com
 hf.co
 huggingface.co
+images.workoscdn.com
 jules.google
 jules.google.com
 labs.google
@@ -45,7 +50,9 @@ poe.com
 pplx.ai
 proactivebackend-pa.googleapis.com
 robinfrontend-pa.googleapis.com
+setup.workos.com
 sora.com
 speechs3proto2-pa.googleapis.com
 stitch.withgoogle.com
+workos.imgix.net
 x.ai

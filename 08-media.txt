@@ -8,12 +8,14 @@ deezer.com
 disneyplus.com
 dssott.com
 dzcdn.net
+fanart.tv
 fast.com
 heads-ak-spotify-com.akamaized.net
 heads4-ak-spotify-com.akamaized.net
 ibytedtos.com
 imgur.com
 jtvnw.net
+librivox.org
 muscdn.com
 musical.ly
 netflix.com
@@ -23,6 +25,7 @@ nflximg.com
 nflximg.net
 nflxso.net
 nflxvideo.net
+omdbapi.com
 patreon.com
 patreonusercontent.com
 pinimg.com
@@ -54,6 +57,7 @@ tiktokv.com
 tiktokv.eu
 tiktokv.us
 tiktokw.us
+trakt.tv
 ttvnw.net
 ttwstatic.com
 tumblr.com
