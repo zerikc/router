@@ -35,6 +35,8 @@ signal.me
 signal.org
 signal.tube
 slack-edge.com
+slack-files.com
+slack-imgs.com
 slack.com
 t.me
 tdesktop.com

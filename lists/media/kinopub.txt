@@ -7,7 +7,6 @@ cdnservices.link
 cdntogo.net
 digital-cdn.net
 i0.wp.com
-ios-kp.store
 kino.pub
 kino.watch
 kinopub.link
@@ -15,6 +14,7 @@ kp-msx.onrender.com
 kpap.link
 kpapp.link
 kpdl.link
+m.staticpop.net
 proxykp.xyz
 pushbr.com
 srvkp.com

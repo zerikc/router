@@ -34,42 +34,42 @@
 
 | Файл | Сервисы | Доменов |
 |---|---|---:|
-| [01-ai.txt](01-ai.txt) | AI-сервисы и инструменты разработки | 73 |
+| [01-ai.txt](01-ai.txt) | AI-сервисы и инструменты разработки | 83 |
 | [02-youtube.txt](02-youtube.txt) | YouTube | 18 |
 | [03-instagram-facebook-whatsapp.txt](03-instagram-facebook-whatsapp.txt) | Instagram, Facebook, WhatsApp, Threads | 23 |
 | [04-telegram.txt](04-telegram.txt) | Telegram: сайты и веб-версия | 17 |
 | [05-twitter.txt](05-twitter.txt) | X / Twitter | 20 |
 | [06-discord.txt](06-discord.txt) | Discord: домены | 21 |
 | [07-kinopub.txt](07-kinopub.txt) | KinoPub: зеркала и CDN | 24 |
-| [08-media.txt](08-media.txt) | Видео, музыка и социальные сервисы | 63 |
-| [09-blocked-other.txt](09-blocked-other.txt) | Signal, Viber, Proton, Roblox и другие сервисы | 34 |
-| [10-software.txt](10-software.txt) | Программы и дизайн | 21 |
-| [11-messengers.txt](11-messengers.txt) | Slack, Zoom, LINE, Matrix, Threema, Wire | 10 |
+| [08-media.txt](08-media.txt) | Видео, музыка, социальные сервисы и медиакаталоги | 67 |
+| [09-blocked-other.txt](09-blocked-other.txt) | Signal, Viber, Proton, Roblox и другие сервисы | 35 |
+| [10-software.txt](10-software.txt) | Программы и дизайн | 31 |
+| [11-messengers.txt](11-messengers.txt) | Slack, Zoom, LINE, Matrix, Threema, Wire | 12 |
 | [12-hdrezka.txt](12-hdrezka.txt) | HDRezka: зеркала и CDN | 15 |
 | [13-anime.txt](13-anime.txt) | Аниме, манга, дорамы и контент 18+ | 38 |
 | [14-news.txt](14-news.txt) | Новости и СМИ | 176 |
-| [categories/ai-chat.txt](categories/ai-chat.txt) | AI-чаты и модели | 51 |
-| [categories/ai-development.txt](categories/ai-development.txt) | AI-инструменты разработки | 14 |
+| [categories/ai-chat.txt](categories/ai-chat.txt) | AI-чаты и модели | 58 |
+| [categories/ai-development.txt](categories/ai-development.txt) | AI-инструменты разработки | 17 |
 | [categories/ai-creative.txt](categories/ai-creative.txt) | Генерация изображений, видео и звука | 8 |
 | [categories/video.txt](categories/video.txt) | Видео и трансляции | 35 |
 | [categories/music.txt](categories/music.txt) | Музыка | 16 |
 | [categories/social.txt](categories/social.txt) | Социальные сервисы | 83 |
-| [categories/messengers.txt](categories/messengers.txt) | Мессенджеры | 54 |
+| [categories/messengers.txt](categories/messengers.txt) | Мессенджеры | 56 |
 | [categories/video-calls.txt](categories/video-calls.txt) | Видеосвязь: домены | 6 |
 | [categories/privacy.txt](categories/privacy.txt) | Почта и приватность: Proton | 5 |
 | [categories/vpn-tools.txt](categories/vpn-tools.txt) | VPN-инструменты: загрузки и документация | 4 |
 | [categories/games.txt](categories/games.txt) | Игры: Roblox | 4 |
 | [categories/dev-tools.txt](categories/dev-tools.txt) | Инструменты разработки | 5 |
-| [categories/software.txt](categories/software.txt) | Программы и дизайн | 21 |
-| [categories/media-catalogs.txt](categories/media-catalogs.txt) | Метаданные медиаклиентов | 2 |
+| [categories/software.txt](categories/software.txt) | Программы и дизайн | 30 |
+| [categories/media-catalogs.txt](categories/media-catalogs.txt) | Метаданные медиаклиентов | 6 |
 | [categories/anime.txt](categories/anime.txt) | Аниме | 18 |
 | [categories/manga.txt](categories/manga.txt) | Манга и тексты | 8 |
 | [categories/dorama.txt](categories/dorama.txt) | Дорамы | 3 |
 | [categories/anime-catalogs.txt](categories/anime-catalogs.txt) | Каталоги аниме | 4 |
 | [categories/adult.txt](categories/adult.txt) | Контент 18+ | 7 |
 | [categories/news.txt](categories/news.txt) | Новости и СМИ | 176 |
-| [categories/books.txt](categories/books.txt) | Книги | 1 |
-| [categories/other.txt](categories/other.txt) | Прочие сервисы | 3 |
+| [categories/books.txt](categories/books.txt) | Книги | 2 |
+| [categories/other.txt](categories/other.txt) | Прочие сервисы | 4 |
 
 <!-- END GENERATED LISTS -->
 
@@ -158,6 +158,31 @@ IP-файлы оставлены без изменений. Это провер�
 зафиксированы в [очереди проверки](review/pending.json).
 
 ## Обновление списков
+
+### Сверка 30 декабря 2026 года
+
+Проверены 566 активных имён: 497 разрешались в A/AAAA, 68 возвращали NODATA,
+`ios-kp.store` — NXDOMAIN у Cloudflare и Google. Последний перенесён в карантин.
+Из установленного набора добавлены `m.staticpop.net`, `librivox.org`,
+`rutracker.org`, `nvidia.com` и `mdblist.com`; назначение и источники указаны
+в [отчёте сверки](review/address-refresh-2026-12-30.json).
+
+Пользователь подтвердил опечатку `ermius.com`: правильный домен — `termius.com`.
+Он уже есть в коллекции; ошибочное имя не добавлено в активные списки.
+Записи карантина с восстановившимся DNS автоматически не возвращаются.
+Прямые маршруты и частные параметры проверенного устройства в VPN-списки
+не включены. Изменения коллекции не применяются к устройствам автоматически.
+
+Дополнительно добавлены служебные домены авторизации ChatGPT, MCP-виджетов Claude,
+агентов Copilot/JetBrains, файлов Slack и функций Miro, Canva и Figma Sites.
+Для медиаклиентов доступны отдельные необязательные списки Trakt, OMDb и Fanart.TV.
+Назначение, источники и DNS-результаты записаны в
+[отчёте расширения](review/service-expansion-2026-12-30.json).
+`figma.app` временно не включён из-за SERVFAIL у двух резолверов.
+Общие CAPTCHA и GitHub API оставлены условными кандидатами; наличие домена
+в официальном allowlist не означает обязательность VPN для каждого аккаунта.
+
+### Сборка
 
 Нужен Python 3.9 или новее; внешние пакеты не требуются.
 

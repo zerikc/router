@@ -17,6 +17,7 @@ rbxcdn.com
 rbxinfra.net
 roblox.com
 robloxdev.com
+rutracker.org
 sc-cdn.net
 sc-static.net
 signal.art

@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-08",
+  "checked_date": "2026-12-30",
   "items": [
     {
       "domains": [
@@ -7,7 +7,8 @@
         "animego.me"
       ],
       "reason": "Наблюдались HTTPS-перенаправления с amedia.site и animego.org; принадлежность сервису ещё не подтверждена.",
-      "action": "Не добавлены в активные списки."
+      "action": "Не добавлены в активные списки.",
+      "checked_date": "2026-12-08"
     },
     {
       "domains": [
@@ -15,7 +16,8 @@
         "pushbr.com"
       ],
       "reason": "TLS-сертификат корневого имени не совпал с именем хоста.",
-      "action": "Сохранены: результат проверки корня не доказывает неисправность поддоменов."
+      "action": "Сохранены: результат проверки корня не доказывает неисправность поддоменов.",
+      "checked_date": "2026-12-08"
     },
     {
       "domains": [
@@ -23,7 +25,8 @@
         "firebaseinstallations.googleapis.com"
       ],
       "reason": "Общие зависимости Google AI из общественного списка; правило может затронуть другие сервисы.",
-      "action": "Добавлять после проверки запросов приложения."
+      "action": "Добавлять после проверки запросов приложения.",
+      "checked_date": "2026-12-08"
     },
     {
       "domains": [
@@ -36,7 +39,71 @@
         "twitterflightschool.com"
       ],
       "reason": "Есть в общественных списках; необходимость для основного сервиса не подтверждена.",
-      "action": "Не добавлены в активные списки."
+      "action": "Не добавлены в активные списки.",
+      "checked_date": "2026-12-08"
+    },
+    {
+      "domains": [
+        "anilibria.uno",
+        "rezka.my"
+      ],
+      "checked_date": "2026-12-30",
+      "reason": "Ранее возвращали NXDOMAIN, теперь оба разрешаются в 103.224.182.238. Принадлежность исходным сервисам не подтверждена.",
+      "action": "Оставлены в карантине по исходной причине до проверки назначения."
+    },
+    {
+      "domains": [
+        "figma.app"
+      ],
+      "checked_date": "2026-12-30",
+      "source": "https://help.figma.com/hc/en-us/articles/19424714305943-Adjust-your-network-settings",
+      "reason": "Имя указано в официальной документации, но текущая проверка Cloudflare и Google возвращает SERVFAIL.",
+      "action": "Не добавлено в активные списки; повторно проверить DNS перед включением."
+    },
+    {
+      "domains": [
+        "hcaptcha.com"
+      ],
+      "checked_date": "2026-12-30",
+      "source": "https://code.claude.com/docs/en/network-config",
+      "reason": "Normal sign-in verification; affects other services using hCaptcha too. Excluded from default active VPN additions because shared across unrelated apps.",
+      "action": "Не включён в активные VPN-списки; подключать при подтверждённой необходимости конкретной функции."
+    },
+    {
+      "domains": [
+        "challenges.cloudflare.com"
+      ],
+      "checked_date": "2026-12-30",
+      "source": "https://code.claude.com/docs/en/network-config",
+      "reason": "Exact shared challenge host; do not broaden to cloudflare.com. Excluded from default active VPN additions because shared across unrelated apps.",
+      "action": "Не включён в активные VPN-списки; подключать при подтверждённой необходимости конкретной функции."
+    },
+    {
+      "domains": [
+        "accounts.spacexsi.com"
+      ],
+      "checked_date": "2026-12-30",
+      "source": "https://cursor.com/docs/enterprise/network-configuration",
+      "reason": "Current Cursor docs redirect to Grok docs and name this transition host. accounts.x.ai is already covered by x.ai.",
+      "action": "Не включён в активные VPN-списки; подключать при подтверждённой необходимости конкретной функции."
+    },
+    {
+      "domains": [
+        "api.github.com"
+      ],
+      "checked_date": "2026-12-30",
+      "source": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reason": "Shared GitHub REST API host; routes API traffic beyond Copilot.",
+      "action": "Не включён в активные VPN-списки; подключать при подтверждённой необходимости конкретной функции."
+    },
+    {
+      "domains": [
+        "github.githubassets.com"
+      ],
+      "checked_date": "2026-12-30",
+      "source": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reason": "Shared GitHub login assets; does not route the github.com login page itself.",
+      "action": "Не включён в активные VPN-списки; подключать при подтверждённой необходимости конкретной функции."
     }
   ]
 }

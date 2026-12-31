@@ -4,11 +4,18 @@ adobe.net
 adobecc.com
 adobelogin.com
 aqara.com
+canva-apps.com
+canva.ai
 canva.com
+canva.link
+canvacode.com
 figma.com
+figma.site
 imazing.com
 jetbrains.com
+miro-apps.com
 miro.com
+mirostatic.com
 notion-custom.com
 notion-static.com
 notion.com
@@ -16,6 +23,8 @@ notion.new
 notion.site
 notion.so
 notionusercontent.com
+nvidia.com
+realtimeboard.com
 sketch.com
 termius.com
 typekit.net

@@ -1,0 +1,391 @@
+{
+  "checked_date": "2026-12-30",
+  "scope": "DNS активной коллекции и карантина; сравнение с установленными доменами. Настройки устройств не изменялись.",
+  "dns_method": "Cloudflare DoH A/AAAA; случаи без адресов повторно проверены через Google DoH. NODATA не считается неисправностью.",
+  "dns_counts_before_update": {
+    "resolved": 497,
+    "NODATA": 68,
+    "NXDOMAIN": 1
+  },
+  "dns_names_checked": 592,
+  "added": [
+    {
+      "domain": "m.staticpop.net",
+      "path": "lists/media/kinopub.txt",
+      "reason": "Хост изображений непосредственно используется HTML существующего зеркала kino.watch.",
+      "sources": [
+        "router-observed",
+        "kinopub-assets"
+      ],
+      "dns": {
+        "checked_date": "2026-12-30",
+        "state": "resolved",
+        "dns_rcodes": {
+          "cloudflare_A": 0,
+          "cloudflare_AAAA": 0
+        }
+      }
+    },
+    {
+      "domain": "librivox.org",
+      "path": "lists/books/librivox.txt",
+      "reason": "Официальный домен библиотеки аудиокниг.",
+      "sources": [
+        "router-observed",
+        "librivox"
+      ],
+      "dns": {
+        "checked_date": "2026-12-30",
+        "state": "resolved",
+        "dns_rcodes": {
+          "cloudflare_A": 0,
+          "cloudflare_AAAA": 0
+        }
+      }
+    },
+    {
+      "domain": "rutracker.org",
+      "path": "lists/misc/rutracker.txt",
+      "reason": "Установленное имя также есть в ранее указанном общественном списке block.",
+      "sources": [
+        "router-observed",
+        "block"
+      ],
+      "dns": {
+        "checked_date": "2026-12-30",
+        "state": "resolved",
+        "dns_rcodes": {
+          "cloudflare_A": 0,
+          "cloudflare_AAAA": 0
+        }
+      }
+    },
+    {
+      "domain": "nvidia.com",
+      "path": "lists/software/nvidia.txt",
+      "reason": "Официальный домен NVIDIA.",
+      "sources": [
+        "router-observed",
+        "nvidia"
+      ],
+      "dns": {
+        "checked_date": "2026-12-30",
+        "state": "resolved",
+        "dns_rcodes": {
+          "cloudflare_A": 0,
+          "cloudflare_AAAA": 0
+        }
+      }
+    },
+    {
+      "domain": "mdblist.com",
+      "path": "lists/media/mdblist.txt",
+      "reason": "Официальный домен сервиса метаданных; покрывает api.mdblist.com.",
+      "sources": [
+        "router-observed",
+        "mdblist"
+      ],
+      "dns": {
+        "checked_date": "2026-12-30",
+        "state": "resolved",
+        "dns_rcodes": {
+          "cloudflare_A": 0,
+          "cloudflare_AAAA": 0
+        }
+      }
+    }
+  ],
+  "new_quarantine": [
+    {
+      "domain": "ios-kp.store",
+      "dns": {
+        "checked_date": "2026-12-30",
+        "state": "NXDOMAIN",
+        "dns_rcodes": {
+          "cloudflare_A": 3,
+          "cloudflare_AAAA": 3,
+          "google_A": 3,
+          "google_AAAA": 3
+        }
+      }
+    }
+  ],
+  "quarantine_latest_dns": [
+    {
+      "domain": "yting.com",
+      "quarantine_reason": "SERVFAIL",
+      "checked_date": "2026-12-30",
+      "state": "SERVFAIL",
+      "dns_rcodes": {
+        "cloudflare_A": 2,
+        "cloudflare_AAAA": 2,
+        "google_A": 2,
+        "google_AAAA": 2
+      }
+    },
+    {
+      "domain": "discordpartygames.com",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "api.theins.info",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "fn-volga.ru",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "kasparov.ru",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "kolsar.org",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "moscowtimes.ru",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "opposition-news.com",
+      "quarantine_reason": "SERVFAIL",
+      "checked_date": "2026-12-30",
+      "state": "SERVFAIL",
+      "dns_rcodes": {
+        "cloudflare_A": 2,
+        "cloudflare_AAAA": 2,
+        "google_A": 2,
+        "google_AAAA": 2
+      }
+    },
+    {
+      "domain": "republic.ru",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "sputnikipogrom.com",
+      "quarantine_reason": "SERVFAIL",
+      "checked_date": "2026-12-30",
+      "state": "SERVFAIL",
+      "dns_rcodes": {
+        "cloudflare_A": 2,
+        "cloudflare_AAAA": 2,
+        "google_A": 2,
+        "google_AAAA": 2
+      }
+    },
+    {
+      "domain": "telegram-cdn.org",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "rezka.land",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "rezka.my",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "vibercdn.com",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "anilibria.uno",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "resolved",
+      "dns_rcodes": {
+        "cloudflare_A": 0,
+        "cloudflare_AAAA": 0
+      }
+    },
+    {
+      "domain": "doramalive.ru",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "kara.su",
+      "quarantine_reason": "SERVFAIL",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "kemono.su",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "cdn3t.store",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "cdn32.lol",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    },
+    {
+      "domain": "ios-kp.store",
+      "quarantine_reason": "NXDOMAIN",
+      "checked_date": "2026-12-30",
+      "state": "NXDOMAIN",
+      "dns_rcodes": {
+        "cloudflare_A": 3,
+        "cloudflare_AAAA": 3,
+        "google_A": 3,
+        "google_AAAA": 3
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "domain": "ermius.com",
+      "reason": "Пользователь подтвердил опечатку: правильное имя — termius.com.",
+      "dns": {
+        "checked_date": "2026-12-30",
+        "state": "resolved",
+        "dns_rcodes": {
+          "cloudflare_A": 0,
+          "cloudflare_AAAA": 0
+        }
+      },
+      "replacement": "termius.com",
+      "replacement_file": "lists/software/utilities.txt",
+      "confirmation": "user"
+    }
+  ],
+  "direct_route_names_published": false,
+  "limitations": [
+    "DNS не подтверждает принадлежность домена или необходимость VPN.",
+    "Возврат DNS у записи карантина не означает восстановление прежнего сервиса.",
+    "Локальный снимок и параметры VPN-сервера не включены в публичные файлы."
+  ],
+  "active_domains_after_update": 570,
+  "dns_counts_after_update": {
+    "resolved": 502,
+    "NODATA": 68
+  }
+}
